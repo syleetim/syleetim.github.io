@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#292729;--muted:#5c5859;--paper:#f8f5f0;--border:#ddd5cd;--accent:#79453d}
+html{scroll-behavior:smooth}
+body{margin:0 auto;background:var(--paper);font:1rem/1.55 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);max-width:1140px;padding:clamp(16px,4vw,40px)}
+header{padding:1rem 0 1.8rem}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:Georgia,serif;font-size:clamp(2.3rem,6vw,4rem);line-height:1.05;font-weight:500;margin-bottom:.7rem}
+h2{font-size:1.5rem;margin-bottom:1rem}
+h3{font-size:1.12rem;margin-bottom:.5rem}
+.eyebrow{letter-spacing:.13em;font-size:.76rem;font-weight:650;color:var(--accent);margin-bottom:.8rem}
+.note,small,figcaption{color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:.35rem .6rem}
+a{color:#693e36;text-underline-offset:.18em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+nav a,.button{display:inline-block;border:1px solid var(--border);padding:.65rem .9rem;border-radius:6px;background:#fff;text-decoration:none}
+nav a:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{scroll-margin-top:1rem;margin-bottom:2rem}
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{padding:1rem;border:1px solid var(--border);background:white;border-radius:12px;min-width:0}
+video{display:block;margin:0 auto 1rem;width:min(100%,340px);height:auto;aspect-ratio:9/16;background:#eee;object-fit:contain;border-radius:6px}
+summary{cursor:pointer;color:var(--accent);padding:.6rem 0;font-weight:600}
+ul{padding-left:1.25rem;margin:.35rem 0}
+li{padding:.35rem 0}
+.slide-strip{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .8rem;margin-bottom:.8rem}
+.slide-strip figure{flex:0 0 min(74%,330px);margin:0;scroll-snap-align:start}
+.slide-strip img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#eee;border:1px solid var(--border);border-radius:6px}
+figcaption{font-size:.9rem;line-height:1.4;padding:.3rem 0}
+footer{padding:2rem 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--border)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

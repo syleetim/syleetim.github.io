@@ -9,6 +9,7 @@ project:
     - python3 scripts/render_research.py
   resources:
     - project_assets/**
+    - fambiz/**
 
 website:
   title: Sang Yoon Tim Lee
